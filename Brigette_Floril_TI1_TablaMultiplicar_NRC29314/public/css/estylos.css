@@ -1,0 +1,78 @@
+/* ============================================
+   ESTILO DEL FONDO GENERAL
+============================================ */
+body {
+    background: linear-gradient(135deg, #0a1649, #624979);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ============================================
+   ENCABEZADO
+============================================ */
+.header-section {
+    background: linear-gradient(135deg, #020821, #576eee);
+    padding: 30px 20px;
+    border-radius: 10px;
+}
+
+/* ============================================
+   INPUTS Y BOTONES
+============================================ */
+.form-control {
+    border: 2px solid #112e71;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #47cf47;
+    box-shadow: 0 0 0 0.2rem rgba(17, 30, 90, 0.5);
+}
+
+/* Estilo cuando la entrada es inválida */
+.form-control.is-invalid {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.15rem rgba(220,53,69,0.25);
+}
+
+.btn-primary {
+    background-color: #222d5e;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #38b638;
+    transform: scale(1.05);
+}
+
+/* ============================================
+   TABLA
+============================================ */
+.table-header {
+    background-color: #1d1e5a;
+    color: white;
+    padding: 20px;
+    border-radius: 10px 10px 0 0;
+}
+
+.resultado-numero {
+    color: black;
+    font-weight: bold;
+}
+
+/* ============================================
+   ALERTA
+============================================ */
+.alert {
+    border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .btn-primary {
+        width: 100%;
+        margin-top: 10px;
+    }
+}

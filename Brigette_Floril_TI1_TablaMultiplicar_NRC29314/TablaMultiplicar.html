@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Tabla de Multiplicar</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="public/vendor/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="public/css/estylos.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">  
+
+                <!-- Encabezado -->
+                <div class="header-section text-white text-center mb-4">
+                    <h1 class="fw-bold">Generador de Tabla de Multiplicar</h1>
+                    <p class="lead">Brigette Floril</p>
+                </div>
+
+                <!-- Tarjeta principal -->
+                <div class="card shadow-lg mb-4">
+                    <div class="card-body">
+
+                        <div class="row g-3 align-items-end">
+
+                            <!-- Input del número y para evitar los decimales -->
+                            <div class="col-md-8">
+                                <input type="number"
+                                       class="form-control form-control-lg"
+                                       id="numeroInput"
+                                       placeholder="Ingresa un número entero entre 1 y 12"
+                                       min="1" max="12" step="1"
+                                       aria-describedby="helpNumero">
+                            </div>
+
+                            <!-- Botón para generar -->
+                            <div class="col-md-4">
+                                <button class="btn btn-primary btn-lg w-100" id="btnGenerar">
+                                    Generar Tabla
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Mensaje de alerta -->
+                        <div id="alerta" class="alert alert-warning d-none mt-3" role="alert">
+                            Por favor, ingresa un número entero entre 1 y 12.
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Área donde aparecerá la tabla -->
+                <div id="resultados"></div>
+
+                <!-- Pie de página -->
+                <footer class="text-center text-white mt-4 p-3" style="background: rgba(0,0,0,0.3); border-radius: 10px;">
+                    <strong>NRC: 29314 | APLICACIÓN TECNOLOGÍAS WEB</strong>
+                </footer>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="public/vendor/bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+
+    <!-- JS principal -->
+    <script src="public/js/main.js"></script>
+
+</body>
+</html>
